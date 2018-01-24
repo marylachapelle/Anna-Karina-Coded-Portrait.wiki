@@ -2,7 +2,9 @@ Welcome to the Anna-Karina-Coded-Portrait wiki!
 
 I made this portrait in a Digital Arts course at Tulane University in 2013. This is my first experience pulling a .pde into Github... it will be an exciting adventure!
 
-Here's the code from my .pde
+Here's the code from my .pde:
+
+
 size(1200,1000); //canvas
 background(255); //background white
 
